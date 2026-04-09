@@ -1,0 +1,52 @@
+.grid-container {
+  display: grid;
+  /* Kita buat 4 kolom agar fleksibel untuk spanning */
+  grid-template-columns: repeat(4, 1fr);
+  gap: 15px;
+  max-width: 900px;
+  margin: 20px auto;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.item {
+  padding: 20px;
+  text-align: center;
+  border-radius: 8px;
+  color: white;
+  font-weight: bold;
+  background-color: #34495e;
+}
+
+/* Ketua: Membentang penuh 4 kolom */
+.ketua {
+  grid-column: span 4;
+  background-color: #24327c;
+  font-size: 1.2rem;
+}
+
+/* Wakil: Membentang 2 kolom di tengah (opsional) atau full */
+.wakil {
+  grid-column: span 4;
+  background-color: #3d409b;
+}
+
+/* Bendahara & Sekretaris: Masing-masing 2 kolom */
+.bendahara, .sekretaris {
+  grid-column: span 2;
+  background-color: #b43438;
+}
+
+/* Kebersihan: Kita buat dia memanjang ke bawah (2 baris) di samping anggota */
+.kebersihan {
+  grid-row: span 2;
+  background-color: #b43438;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Anggota: Menempati sisa kolom yang ada */
+.anggota {
+  background-color: #004675;
+  font-weight: normal;
+}
